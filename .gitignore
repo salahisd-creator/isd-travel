@@ -1,0 +1,32 @@
+# الحزم والبناء
+node_modules/
+client/dist/
+
+# بيانات الزبائن وكلمات المرور — لا تُرفع أبداً
+server/storage/
+server/backups/
+storage/
+backups/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.migrated
+admin-password.txt
+
+# الأسرار
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# أخرى
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+
+# أدوات الرفع المحلية
+github-*.bat
+github-*.txt
